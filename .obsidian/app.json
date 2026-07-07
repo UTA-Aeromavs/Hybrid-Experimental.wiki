@@ -1,3 +1,7 @@
 {
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "newFileLocation": "root",
+  "newFileFolderPath": "doc_assets",
+  "attachmentFolderPath": "doc_assets",
+  "useMarkdownLinks": true
 }
