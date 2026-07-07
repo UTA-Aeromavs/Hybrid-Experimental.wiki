@@ -3,5 +3,6 @@
   "newFileLocation": "root",
   "newFileFolderPath": "doc_assets",
   "attachmentFolderPath": "doc_assets",
-  "useMarkdownLinks": true
+  "useMarkdownLinks": true,
+  "newLinkFormat": "relative"
 }

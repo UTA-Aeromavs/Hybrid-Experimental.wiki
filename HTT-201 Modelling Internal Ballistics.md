@@ -11,9 +11,11 @@ $$G=\frac{\dot m}{A}$$
 
 This relation can be directly derived from the first principles, namely solely through convection and assuming the Reynolds analogy which assumes that heat transfer is proportional to fluid velocity which is generally true given that the deflagration reaction occurs within the boundary layer of the fluid which has been experimentally shown.
 
-![](Pasted%20image%2020260706190832.png)
+![Schlieren Photograph of Boundary Layer](doc_assets/Pasted%20image%2020260706191458.png)
+
 Generally this shows that the fuel grain regression is primarily driven through convection as opposed to radiation for low oxidizer mass flux (which as a reminder generally becomes true as the chamber size _increases_ so for small engines we can neglect this effect).
-![](Pasted%20image%2020260706190855.png)
+
+![Radiation Effect on fuel regression rate](doc_assets/Pasted%20image%2020260706191556.png)
 
 The formula cannot be explicitly solved. This is because the total mass flux rate is a function of the fuel mass flux, which is in itself a function the regression rate.
 
@@ -21,7 +23,7 @@ $$G=G_o+G_f(\dot r)$$
 
 As such calculation must be done recursively. In order to do this first assume that the fuel mass flux is zero, using the current chamber radius and oxidizer mass flow calculate what the regression rate should be, then use that to calculate a new mass flux until values converge before integrating the radius.
 
-![](Pasted%20image%2020260706190922.png)
+![Burning rate contour](doc_assets/Pasted%20image%2020260706191623.png)
 
 On top of integrating the regression rate over the time and the length of the chamber, the actual calculations become highly coupled with a system which is difficult to troubleshoot and fit parameters to given data. Simplified models are used in order to determine these empirical constant and to give first order estimates of solutions by making various assumptions.
 
