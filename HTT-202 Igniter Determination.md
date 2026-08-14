@@ -1,8 +1,8 @@
-
+#draft 
 The following is a brief on determining the igniter for HX-1 analytically. 
 
 # What type of igniters?
-Write your paragraph here. 
+We chose dual stage e-match + AP/HTPB
 
 ### Pyrogen Mass Determination
 
