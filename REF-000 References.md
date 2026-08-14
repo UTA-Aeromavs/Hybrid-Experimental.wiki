@@ -7,6 +7,7 @@ Chapter by chapter summary of textbooks with links
 - [[REF-103 Humble space propulsion analysis and design summary]] Propulsion textbook with detailed design procedures and derivations; thorough explanation of internal ballistics
 - [[REF-104 Yang Liquid Rocket Thrust chambers Summary]] AIAA collection of articles about various aspect of designing liquid rocket thrust chambers; Detailed design and evaluation guide for injectors
 - [[REF-105 Shigleys Mechanical Design summary]] Mechanics textbook; Useful guides for failure modes
+- [REF-106 Fundamentals of Heat and Mass Transfer by Frank P. Incropera](https://drive.google.com/file/d/12a2qf_X9V-WM4rD5BRnIZ3Lf2ekiCyfr/view?usp=sharing), useful for heat transfer
 
 # Software
 Overview of software with links to helpful guides and on-boarding tools
