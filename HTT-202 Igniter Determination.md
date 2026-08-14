@@ -72,6 +72,7 @@ Let us start with the diffusion equation: $∂T/∂t = α (∂²T/∂x²)$
 
 #### Mass determination & Chemistry
 This part is to focus on the conservation of energy. The pyrogen should release chemical energy when it burns:
+
 $$
 E_chem = m_{ign} \cdot \Delta H_{c,ign}
 $$
