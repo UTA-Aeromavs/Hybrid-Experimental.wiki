@@ -23,12 +23,12 @@ With a proper understanding one can determine the following 1-D heat diffusion e
 $$ \frac{\partial T}{\partial t} = \alpha (\frac{\partial^2 T}{\partial x^2}), \alpha \equiv \frac{k}{\rho c_\rho}$$
 
 Quick notes on the variables:
-x: depth into wax from surface. 
-* This face is closer to the injector, not the throat.
-k: thermal conductivity
-$\rho$: density
-$c_\rho$ specific heat
-$\alpha$: thermal diffusivity
+* x: depth into wax from surface. 
+	* This face is closer to the injector, not the throat.
+* k: thermal conductivity
+* $\rho$: density
+* $c_\rho$ specific heat
+* $\alpha$: thermal diffusivity
 
 ref. Fundamentals of Heat & Mass Transfer, check it out in [REF-000 References](REF-000%20References.md)
 
