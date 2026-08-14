@@ -1,5 +1,5 @@
-#draft 
-The following is a brief on determining the pyrogen mass of the igniter for HX-1, analytically. This does not focus on the 
+
+The following is a brief on determining the pyrogen mass of the igniter for HX-1, analytically. This does not focus on the utilization of the F-H Solid Motor method.
 
 # What type of igniters?
 As of 8/14/2026 we have two options: dual stage e-match + Ammonium Perchlorate with an HTPB binder, or a F-H class solid motor that will be broken into and placed at the head. 
@@ -27,7 +27,7 @@ It is also important to note, that we need Ammonium Perchlorate because HTPB alo
 Outside of university teams, there are plenty of usages of this dual stage (e-match+AP/HTPB) architecture. The following are the resources used to make the determination.
 * US Patent 3518828A. Inventors Bradford and Jones 1968 US Air Force. This is a textbook description of what a dual-stage igniter does.
 * US Patent 5579636. Inventor G. Rosenfield, 1995. This document covers the black powder charge as an igniter at the head of the chamber. This is essentially a commercial design.
-* Forward Igniter by John Coker (jcrocket.com) This an excellent, plain-language explanation of the e-match + pyrogen setup. It also gives a brief on what Pyrogen mixes actually do once lit/ 
+* Forward Igniter by John Coker (jcrocket.com) This an excellent, plain-language explanation of the e-match + pyrogen setup. It also gives a brief on what Pyrogen mixes actually do once lit. 
 
 ### Pyrogen Mass Determination
 
