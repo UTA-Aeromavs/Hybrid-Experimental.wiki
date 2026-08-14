@@ -117,10 +117,10 @@ So with the numbers:
 * $\Delta T = 350 K$
 * $\alpha = 1.1 \times 10^{-7} m^2/s$
 * $t_{ign} = 0.2s$
+
+
 we can determine the necessary values: 
-$$
-Q" = 2(900)(2500)(350)\sqrt{\frac{(1.1\times10^{-7})(0.2)}{\pi}} \approx 1.32 \times 10^5 J/m^2
-$$
+$Q" = 2(900)(2500)(350)\sqrt{\frac{(1.1\times10^{-7})(0.2)}{\pi}} \approx 1.32 \times 10^5 J/m^2$
 
 $$
 Q_{req} = Q" \times A_{face} \approx 1.32\times 10^5 \times 6.93\times10^{-4} \approx 91.5 J
