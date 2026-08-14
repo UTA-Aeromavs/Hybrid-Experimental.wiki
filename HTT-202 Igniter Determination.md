@@ -107,8 +107,7 @@ where, $\Delta H_{c,ign}$ is the specific heat of combustion of the AP/HTPB grai
 It is important to realize that only a fraction of $\eta_{transfer}$ actually reaches the wax surface as absorbed heat. The rest will probably heat the pre-chamber gas, radiating elsewhere, and escaping toward the injector, etc:
 
 $$
-Q_{req} = \eta_{transfer} \cdot m_{ign} \cdot \Delta H_{c,ign} \Rightarrow m_{ign} = \frac{Q_{req}}{\eta_{transfer}\cdot\Delta H_{c,ign}}
-$$
+Q_{req} = \eta_{transfer} \cdot m_{ign} \cdot \Delta H_{c,ign} \Rightarrow m_{ign} = \frac{Q_{req}}{\eta_{transfer}\cdot\Delta H_{c,ign}}$$
 where $Q_req = Q'' \times A_{face}$, is the total energy needed over the entire ignition zone area.
 
 It is also important to realize that the actual value of $\eta_{transfer}$ is not derivable from first principles - it depends on jet geometry, standoff, and confinement. Teams usually back it out from test data. 
