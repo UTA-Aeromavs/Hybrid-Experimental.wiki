@@ -1,8 +1,33 @@
 #draft 
-The following is a brief on determining the igniter for HX-1 analytically. 
+The following is a brief on determining the pyrogen mass of the igniter for HX-1, analytically. This does not focus on the 
 
 # What type of igniters?
-We chose dual stage e-match + AP/HTPB
+As of 8/14/2026 we have two options: dual stage e-match + Ammonium Perchlorate with an HTPB binder, or a F-H class solid motor that will be broken into and placed at the head. 
+
+#### Why did we go with dual stage, etc?
+To understand our decision we must first look into the setup architecture. 
+
+There are three types of setups: Single, double, and triple stage. 
+
+* A single stage is usually the cheapest to build. Usually people would use Black Powder (BP) and Nichrome/Thermite. 
+	* Nichrome or Thermite are the initiators and the BP is the actual pyrotechnic charge. 
+	* The issue with this setup is that there is a big risk of something called a hang fire - a delayed explosion. 
+	* To avoid a hang fire we can treat this method as a characterization tool rather than an official test tool.
+* A dual stage usually consists of an e-match and a HTPB pellet. This is a standard. 
+	* E-matches give fast, reliable, low current initiation
+	* The HTPB booster burns enough to establish a flame front of the paraffin. 
+	* A lot of teams like Purdue, USC, and McGill used a similar setup. 
+* A tri-stage usually consists of e-match, booster, and a larger pyrogen. This is to add a redundancy.
+	* This is significantly useful competition flights.
+
+Now it is important to note there are fears of trying to utilize HTPB because of its known dangers. Hence there is a secondary option, where we use part of a F-H solid motor to start ignition. This is also something that the McGill Rocketry team has done. 
+
+It is also important to note, that we need Ammonium Perchlorate because HTPB alone is not oxidized. Hence HTPB acts as a binder in this scenario.
+
+Outside of university teams, there are plenty of usages of this dual stage (e-match+AP/HTPB) architecture. The following are the resources used to make the determination.
+* US Patent 3518828A. Inventors Bradford and Jones 1968 US Air Force. This is a textbook description of what a dual-stage igniter does.
+* US Patent 5579636. Inventor G. Rosenfield, 1995. This document covers the black powder charge as an igniter at the head of the chamber. This is essentially a commercial design.
+* Forward Igniter by John Coker (jcrocket.com) This an excellent, plain-language explanation of the e-match + pyrogen setup. It also gives a brief on what Pyrogen mixes actually do once lit/ 
 
 ### Pyrogen Mass Determination
 
