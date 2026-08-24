@@ -32,7 +32,7 @@ Lead Mechanics Technician on site. Performs mechanical setup and monitors mechan
 ##### Electronics Field Technician 1 (ET1)
 Lead Electronics Technician on site. Performs electrical systems setup and monitors electrical system during testing for failure points. Will send radio command to system on-board computers to initiate and shut down tests. Will perform on site fixes prior to any tests if safe to do so with approval from Test Manager. 
 
-
+==================================================================
 #### Supporting Technicians
 All of the members who assist in the setup, and clean up of the equipment, providing their support and expertise when needed. 
 
