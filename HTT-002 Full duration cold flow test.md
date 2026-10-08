@@ -80,7 +80,7 @@ Remembering the goal of the CFT, the system has a few designs being assessed. 
 * Did the system hold pressure with water passing through and not leak or experience other failures?
 * Was the pressure held at 1000 psi? \[Pass / Fail]
 * Summary of Hydrostatic test:
-	* What is the Hydrostatic test? What is the Hydrostatic Test? The purpose is to ensure that all components in the configuration can maintain pressure during the subsequent cold-flow test. The procedure involves cleaning all parts, then circulating water through the system at the specified pressure rating. The system is monitored for leaks and backflow at all connection points. If the system hold pressure without leaks, its dried thoroughly without disassembly and can proceed to the Cold Flow Test.
+	* What is the Hydrostatic test? The purpose is to ensure that all components in the configuration can maintain pressure during the subsequent cold-flow test. The procedure involves cleaning all parts, then circulating water through the system at the specified pressure rating. The system is monitored for leaks and backflow at all connection points. If the system hold pressure without leaks, its dried thoroughly without disassembly and can proceed to the Cold Flow Test.
 	* Summary: Summary
 
 * Electronics Validation
@@ -293,6 +293,18 @@ If any adjustments to location of test equipment must be made: 
 5. Denote new location and orientation of equipment and communicate to team
 6. Slowly move test stand to new location and orientation 
 7. Repeat Steps 20-34 in Section 6 to resume testing
+
+Fire Issue:
+1. Announce fire is occurring, shut off Nitrous remotely if possible
+2. Grab fire extinguisher and smother out fire.
+3. Inform proper authorities as directed by the RSO.
+
+Personnel Injury:
+1. Announce personnel injury
+2. Inform RSO & Contact authorities if needed 
+3. Remove person from site if possible
+4. Utilize equipment from First AID kit to fix issue unless told otherwise.
+
 
 
 ### Summary and Suggestions
