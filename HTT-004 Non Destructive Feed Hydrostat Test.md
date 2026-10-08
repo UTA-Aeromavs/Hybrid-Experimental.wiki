@@ -9,12 +9,53 @@ Requires
 ### HST.1 Purpose of the Hydrostatic Test
 The Hydrostatic Test (HST) validates the structural integrity and leak-tightness of the fuel system before pressurized flow testing. By using water as a non-hazardous test medium, the test safely exposes design and manufacturing flaws without the risks associated with combustible propellants – allowing engineers to identify and correct problems cost-effectively before critical testing phases.   
 
-Prior to the test, the entire system will be cleaned thoroughly to avoid contamination from machining and external debris. The cleaning will utilize industrial cleaners, water, isopropyl alcohol, and the ultrasonic cleaner. Once everything has been cleaned, the team will assemble the system.   
+Prior to the test, the entire system will be cleaned thoroughly to avoid contamination from machining and external debris. The cleaning will utilize industrial cleaners, water, isopropyl alcohol, and the ultrasonic cleaner. Once everything has been cleaned, the team will assemble the system.  With the system assembled, the system stressed under a leaky soap test to find weak points and fix it prior to pressurization. 
 
 The HST achieves several critical objectives. First, it verifies that all welded joints, threaded connections, and component interfaces are properly sealed and can withstand operational pressures. Second, it confirms that the system maintains pressure without leaks across the entire assembly and all connection points. Third, it identifies manufacturing defects such as pinholes, cracks, improper welds, and assembly errors that could compromise system safety. Finally, it validates that no backflow occurs through one-way valves or check valves. During the test, the HST establishes baseline pressure-holding capability and provides a final validation of system integrity.
 
 ### HST. 2 Required Tools
 The following tools will be signed and checked off on the physical copy of the Hydrostatic  Testing Checklist.
+
+* Trailer
+* NEMA/ Wood box + Electronics Box
+	* Attached to Nitrous Tank Holder
+	* Electronics and Wiring set in box prior to test day
+* Test Stand 
+- Nitrous Feed Line System 
+- Pressure Transducers 
+- Multimeter 
+- Gas Sensors
+	- Honeywell Sensor
+	- Toptes Sensor
+- CO2 canisters
+- Electrical Tape 
+- Wire Stripper 
+- Crimping Tool 
+- Spare power cables between power supply and microcontrollers 
+- Spare Microcontroller (HELTEK ESP 32) 
+- Solid Core Wire 
+- Wire Cutter
+- Pipe Dope 
+- Teflon Tape (PTFE) 
+	- Heat Based
+- 2x Adjustable Crescent Wrench 
+- Pipe Wrench 
+- Duct Tape 
+- Paracord 
+- Multiple Zip Ties 
+- Clamp 
+- Hex Headset
+- Allen Key Set 
+- Buckets 
+- Motor to pump water (yet to determine)
+- Cold Water 
+- Linear Actuator
+- Combustion Chamber
+- Actuators
+- Load sensor
+- First AID Kit
+- Fire extinguishers
+
 
 ### HST.3 Design Requirements Assessed
 1. The system has to hold at least 1000 psi and allow proper fluid flow 
@@ -24,12 +65,51 @@ The following tools will be signed and checked off on the physical copy of the H
 
 
 ### HST.4 Pass/Fail Criterion
-1. HI
-
+1. Summary of the [HTT-008 Leaky Soap Test](HTT-008%20Leaky%20Soap%20Test.md) : 
+	* What is the Leaky Soap Test? The leaky soap test allows the team to test leaks with out harmful chemicals. In this case, the team utilizes diluted dish/hand soap, which is then pumped into the system too look for clogs and leaks. This allows the team make fixes prior to pressurization with water to 1000 psi, inhibiting any 
+	* Summary: 
+2. Electronics validation
+3. Materials Packed
+4. RSO Approval \[Pass / Fail ]
+5. Mechanics
+	* Can the system hold 1000 psi? \[PASS / FAIL]
+	* Is the MTS secure? \[PASS / FAIL]
+	* Are all components on the MTS Secure and immovable for the testing phase? \[PASS / FAIL]
+6. Are there pressure leaks? 
+	1. True / False 
+	2. If it does leak, can the leaks be fixed? 
+		1. True / False
+7. Is the Linear actuator able to move to set positions?
+8. Pressure and Temperature monitoring \[PASS / FAIL]
 
 ### HST.5 Flight Deck & Required Personnel
-hi
+The roles of the Flight Deck and personnel are not restricted to organizational roles. This is to ensure that all knowledgeable personnel are applied efficiently.
 
+#### Flight Deck
+While all members are outside of the exclusion zone for the test, the members of the flight deck are the only personnel operating the test equipment during the tests.
+
+##### Test Manager (TM)
+Will ensure the team follows standard, emergency, and safety procedures as setup and tests are performed. Team will progress through the test at the order/discretion of the Test Manager. Test Manager will cancel test if any Pass/Fail criterion fails or if a Standard Procedure is unable to be completed.
+
+##### Mechanics Field Technician 1 (MT1)
+Lead Mechanics Technician on site. Performs mechanical Setup and monitors mechanical system during testing for failure points. Will perform on site fixes prior to any tests if safe to do so with approval from the Test Manager
+
+##### Electronics Field Technician 1 (ET1)
+Lead Electronics Technician on site. Performs electrical systems setup and monitors electrical system during testing for failure points. Will send radio command to system on-board computers to initiate and shut down tests. Will perform on site fixes prior to any tests if safe to do so with approval from Test Manager. 
+
+==================================================================
+
+#### Supporting Technicians
+All of the members who assist in the setup, and clean up of the equipment, providing their support and expertise when needed. 
+
+##### Mechanics Field Technician 2 (MT2)
+Assists MT1 with the mechanical setup and monitoring the system during testing for failure points. Will assist in performing on sites prior to any tests if safe to do so with approval from the Test Manager. 
+
+##### Electronics Field Technician 2 (ET2)
+Assists ET 1 with electrical system setup and monitoring electrical system during testing for failure points. Will perform on site fixes prior to any tests if safe to do so with approval from the Test Manager.
+
+##### Support Technicians
+Will support the other roles by filling in gaps. Helps with the movement of equipment and safety too. Consists of other members not participating in the roles listed above.
 
 ### HST.6 Standard Procedure
 Personnel responsible for each step is denoted in parenthesis next to the checkbox. 
@@ -38,8 +118,93 @@ Personnel responsible for each step is denoted in parenthesis next to the checkb
 2. IF multiple personnel are required, step will denote (+) between roles
 3. If step does not require a specific person, such as transporting equipment to the MTS, step will denote (# Other).
 
-#### Beginning of the Standard Procedure
-1. check in
+#### Systems & Pump Check
+1.  (TM) Check in with the RSO and communicate the CFT plan
+2. (TM) Work with RSO to determine appropriate test stand location
+	1. Test location should consider:
+		1. Distance from possible safety lines
+		2. Wind direction and speed 
+		3. Orientation test stand is placed 
 
+3.  Collect water into a reservoir.
+4. (TM + MT1 + ET1) Ensure system is connected to the MTS
+5. Electronics: Solenoid 
+6. (MT1) Connect pump to water line and reservoir.
+	1. Ensure high-pressure hose is connected to the pump securely. 
+7. Connect pump to the system.
+8. Ensure pump valve is physically closed.
+9. Turn on pump.
+10. Check pressure gauge - ensure reading zero.
+11. Make verbal command: "PUMP OPEN".
+12. Open Pump valve - relive pump of fluid into the system.
+	1. Ensure the bleed valve is open.
+	2. Ensure the solenoid is open.
+13. Ensure bleed valve has consistent fluid coming out.
+	1. If successful close bleed valve.
+
+#### Standard Procedure
+Start the Hydrostatic test.
+
+1. Continuously pump until 800 psi reached.
+2. Pump to hold at 800 psi.
+3. Check for leaks at all connections and ports.
+4. Increase pressure until 1000 psi reached.
+5. Pump to hold at 1000 psi.
+6. Check for leaks at all connections and ports. 
+7. Open bleed valve away from electronics and people.
+
+8. Pressure Transducer calibration:
+	1. Using the hydrostatic test, hold to various test pressure leading up to 800 psi and 1000 psi. 
+		1. Each pump should increase between 50-100 psi.
+		2. Record the various pressures down, and respective voltage values.
+		3. Plot in excel, to create function of 1st order (linear) - ideally what fits the function best
+		4. Take reading in the cold-flows too.
+		5. \[PASS / FAIL]
+
+9. Drying the system:
+	1. Use inert gas (e.g CO2) to dry out the test system.
+	2. If no inter gas is available, use the N2O during the cold-flow test to dry out the system.
+	3. Wait 10 minutes for CO2 to clear area before approaching system (currently arbitrary time, looking to safety rules from EH&S).
+
+10. Prep for the Cold Flow Test (CFT) IFF there are no leaks through the system.
+11. Disconnect the water line from the pump
+12. Disconnect the pump from the system.
+13. Electronics can stay connected - unless repairs need to be made.
+14. Begin preparations for the Cold Flow Test 
+
+#### Emergency Procedures
+
+Leaks Issue:
+1. If there are fluid leaks present and noticed at any point in the system - initiate shut down. Look to the shutdown procedure for adjustments below.
+	1. For shutdown, close shut-off pumps to section off the leak.
+	2. Isolate the leak
+2. Once the leak has been isolated
+	1. Clear the system of water
+	2. Either:
+		1. Add pipe dope to the leaking joint
+		2. Tighten the joint.
+3. Repeat the process for all leaks.
+4. Once leaks have been cleared, return to step 1 of the Standard Procedure. 
+
+Fire Issue:
+1. Announce fire is occurring, shut off water remotely if possible
+2. Grab fire extinguisher and smother out fire.
+3. Inform proper authorities as directed by the RSO.
+
+Personnel Injury:
+1. Announce personnel injury
+2. Inform RSO & Contact authorities if needed 
+3. Remove person from site if possible
+4. Utilize equipment from First AID kit to fix issue unless told otherwise.
+ 
+Shutdown to make adjustments: 
+- Close Nitrous tank line
+- DISARM the system by switching the arming switch to the OFF position
+- Unplug batteries
+- Detach electric wires from electronics box to fluid system and instrumentation
+- Denote new location and orientation of equipment and communicate to team
+- Slowly move test stand to new location and orientation
+- Repeat Steps 25–39 in HFT.6 to resume testing
 
 ### Summary & Suggestions
+Filled out during test.
