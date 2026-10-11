@@ -3,6 +3,8 @@ Requires
 [[HTT-006 Instrumentation Calibration]]
 [[HTT-104 Test stand integration]]
 [HTT-008 Leaky Soap Test](HTT-008%20Leaky%20Soap%20Test.md)
+[HTT-009 Cleaning Standard](HTT-009%20Cleaning%20Standard.md)
+
 
 ## Hydrostatic Test & Procedure
 
@@ -81,6 +83,7 @@ The following tools will be signed and checked off on the physical copy of the H
 		1. True / False
 7. Is the Linear actuator able to move to set positions?
 8. Pressure and Temperature monitoring \[PASS / FAIL]
+9. Are all components properly cleaned? \[PASS/FAIL]
 
 ### HST.5 Flight Deck & Required Personnel
 The roles of the Flight Deck and personnel are not restricted to organizational roles. This is to ensure that all knowledgeable personnel are applied efficiently.
