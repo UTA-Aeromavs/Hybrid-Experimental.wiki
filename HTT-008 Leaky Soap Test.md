@@ -3,45 +3,56 @@ Requires:
 ## Leaky soap test procedure
 
 ### LST.1 Purpose of the Leaky Soap Test
-The Leaky Soap Test (LST) validates the securement of any and all component prior to full pressurization. By using diluted soap, the test checks for leaks among fittings across the entire system. 
-
-The LST achieves several critical objectives:
+The Leaky Soap Test (LST) validates the securement of any and all component prior to full pressurization. By using diluted soap, the test checks for leaks among fittings across the outside of the entire system. It is a safer method to check for cracks, damage, and leaks across all components without high pressurization. 
 
 ### LST.2 Required Tools
 The following tools will be signed and checked off on the physical copy of the Leaky Soap Testing Checklist.
 
 1. Water
 2. Dish Soap
-3. Assembled 
+3. Assembled System or required subsystem.
+4. Bucket
+5. Lab Pneumatic Air Lines/ Air compressor
+6. Brush or cloth
+
+PPE:
+1. Safety Glasses
+2. Nitrile Gloves
+
+Emergency equipment:
+1. Fire Extinguisher
+2. First Aid Kit. 
 
 ### LST.3 Design Requirements Assessed
-1. The system has to hold at least 1000 psi and allow proper fluid flow 
+1. The system has to hold at least 100 psi and allow proper fluid flow 
 	1. without leaks and chokes.  
 2. The cutoff valves need to function properly 
-3. Calibrate Pressure Transducer
+3. Solenoid functional
+4. All components maintain no damage or cracks before, during, or after the test. 
+5. All components must fit correctly according to the assembly procedure.
+6. Gauges must be functional
 
 
 ### LST.4 Pass/Fail Criterion
 1. Are assembled parts correctly fitted? \[Pass / Fail]
 2. Are there NO non-pressure leaks occurring \[Pass / Fail]
-3. 
+3. Gauges are nominally functional. \[PASS / FAIL]
+4. Solenoid are nominally functional. \[PASS / FAIL]
 
 
 ### LST.5 Flight Deck & Required Personnel
 The roles of the Flight Deck and personnel are not restricted to organizational roles. This is to ensure that all knowledgeable personnel are applied efficiently.
 
-#### Deep Cleaning Personnel
+##### Mechanics Field Technician 1
+Lead Mechanics Technician on site. Performs mechanical setup and monitors mechanical system during testing for failure points. Will perform on site fixes prior to any tests if safe to do so with approval from the Test Manager
 
-##### Cleaner 1 
-
-Will ensure all components are cleaned while following lab safety procedures. Will operate the ultrasonic cleaner to ensure cleanliness of all components. Once cleaning is completed, all components will be assembled into the original system 
-
-##### Cleaner 2 & 3 (optional) 
-
-Will support Cleaner 1 to help disassemble all the components and clean all the components. Will not operate the ultrasonic cleaner without the approval of a lead or Cleaner 1. Will also assist in assembly of the entire system.
+##### Electronics Field Technician 1 (ET1)
+Lead Electronics Technician on site. Performs electrical systems setup and monitors electrical system during testing for failure points. Will send radio command to system on-board computers to initiate and shut down tests. Will perform on site fixes prior to any tests if safe to do so with approval from Test Manager. 
 
 #### Leaky Soap Test Personnel
 
+##### Supporting Technicians 
+All of the members who assist in the setup, and clean up of the equipment, providing their support and expertise when needed. 
 
 ### LST.6 Standard Procedure
 Personnel responsible for each step is denoted in parenthesis next to the checkbox. 
@@ -50,35 +61,46 @@ Personnel responsible for each step is denoted in parenthesis next to the checkb
 2. IF multiple personnel are required, step will denote (+) between roles
 3. If step does not require a specific person, such as transporting equipment to the MTS, step will denote (# Other).
 
-#### Beginning of the Standard Cleaning Procedure
-1. Begin by wearing all PPE
-	* Nitrile gloves
-	* Safety Glasses
-	* N95 Masks
-	* Lab coat
-2. Acquire all components of the system system setup for the cold-flow and hot fire that need to be cleaned. 
-	* Disassemble all components if possible.
-3. Remove ALL PTFE and all physical debris from any components.
-	* Do a wipe down softly and thoroughly with a tissue paper.
-4. Connect the Ultrasonic cleaner to the wall and turn on.
-	* Set the ultrasonic timer to 15 minutes.
-	* Set the temperature 50 degrees Celsius
-	* Order of cleaning for all components: Degreaser diluted, Water, Isopropyl Alcohol.  Below you will see why this is the order along with necessary steps to take. Please make sure to follow them to a tee. 
-	* Chemicals:
-		1. Degreaser: Add 4 parts water and 1 part degreaser to the ultrasonic cleaner tub.
-			* Do NOT pass the max line in the ultrasonic cleaner.
-		2. Once up to temperature, add limited number of components to the bath, so as to not damage them or the cleaner.
-		3. Turn on ultrasonic cleaner timer - set it to 15 minutes.
-		4. Once ALL necessary components have gone through the degreaser, remove the degreaser into a safe disposal area. 
-	* Repeat the steps under Chemicals until all components are cleaned properly in water and isopropyl alcohol - IN THAT ORDER. 
-		1. Note: when using isopropyl 99% DO NOT TURN ON the timer on the ultrasonic cleaner. Use a different timer for timing 15 minutes. Reason is that Isopropyl can release toxic gases unsafe for human, potentially resulting in nose and throat irritation. Prolonged and repeated exposure to the gas can result in headaches, dizziness, confusion, loss of coordination, unconsciousness and other fatal injuries.
-		2. Do NOT add water to isopropyl alcohol.
-		3. Do not add anything else to the water when cleaning in water.
-		4. Make sure to air-dry the components after each round of cleaning.
-	* Order of cleaning for all components: Degreaser diluted, Water, Isopropyl Alcohol
-	* Ensure each component is set aside and dried properly
-5. Once all the components are cleaned and dried - return all hazardous chemicals to their respective safety locations as determined by Lab rules and EH&S.
-	* As of April 2026, both the industrial degreaser and isopropyl alcohol should be returned to the flammable's cabinet. 
+
+
+#### Beginning of the Standard Leaky Soap Test
+1. (MT1 + ET1) Ensure all members of the test are wearing proper PPE.
+2. (MT1 + ET1) With all components cleaned and assembled according the design requirements, prep the diluted soap.
+	1. Dilute the soap with water. use 1 part soap and 3 parts water.
+	2.  Pour the water into the soap carefully, to ensure there are minimal bubbles. 
+	3. This liquid should be in a bucket. 
+3. (MT1) Once diluted soap is ready, check if the system/ subsystem is properly fitted according the assembly procedures or drawings.
+4. (ET1) Check if the solenoid is functioning properly
+	1. There must also be no broken wires
+	2. If the solenoid doesn't work or there are exposed/broken wires:
+		1. Stop the test and/or replace solenoid.
+5. (MT1) Connect the air compressor to the system. 
+	1. Ensure all system is securely connected to the air compressor. 
+	2. System must also be secure and not move during the test.
+6. (MT1 + ET1) Turn on the air compressor - maximum pressure should be 100 psi.
+7.  (MT1) Use a brush or cloth to lather up the OUTSIDE of the system with diluted soap.
+	1. DO NOT inject the system with soap - it will damage the system and violates the cleanliness required for a pure oxygen environment.
+	2. Ensure NO soap comes in contact with electronics.
+	3. Make sure to use the electronics box/NEMA box.
+	4. (ET1) Watch the pressure gauge as you lather the system with the diluted soap. 
+	5. (MT1) As you lather the system up with diluted soap watch for bubbles across all components and joints. 
+	6. (MT1 + ET1 + ST) If there are bubbles visible, mark it on the system drawing to indicate replacement or addition of PTFE.
+8. Once all components are checked, carefully use a clean cloth/tissue paper and remove all diluted soap from the outside of the system. 
+9. If there are any fires or personnel injuries default to the emergency procedures for the required issue.  
+
+#### Emergency Procedures
+Fire Issue:
+1. Announce fire is occurring, shut off air compressor remotely - if possible.
+2. Grab fire extinguisher and smother out fire.
+3.  Check for injuries and use the First Aid Kit as necessary 
+4. At the same time inform proper authorities as directed by the RSO or site/building manager.
+
+Personnel Injury:
+1. Stop the test.
+2. Announce personnel injury
+3. Inform RSO & Contact authorities if needed 
+4. Remove person from site if possible
+5. Utilize equipment from First AID kit to fix issue unless told otherwise
 
 
 ### Summary & Suggestions
