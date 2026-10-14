@@ -55,6 +55,8 @@ The following tools will be signed and checked off on the physical copy of the H
 - Combustion Chamber
 - Actuators
 - Load sensor
+- Nitrile Gloves
+- Safety glasses.
 - First AID Kit
 - Fire extinguishers
 
@@ -148,15 +150,15 @@ Personnel responsible for each step is denoted in parenthesis next to the checkb
 #### Standard Procedure
 Start the Hydrostatic test.
 
-1. Continuously pump until 800 psi reached.
-2. Pump to hold at 800 psi.
-3. Check for leaks at all connections and ports.
-4. Increase pressure until 1000 psi reached.
-5. Pump to hold at 1000 psi.
-6. Check for leaks at all connections and ports. 
-7. Open bleed valve away from electronics and people.
+1. (MT1) Continuously pump until 800 psi reached.
+2. (MT1) Pump to hold at 800 psi.
+3. (MT1 + ST) Check for leaks at all connections and ports.
+4. (MT1) Increase pressure until 1000 psi reached.
+5. (MT1) Pump to hold at 1000 psi.
+6. (MT1 + ST) Check for leaks at all connections and ports. 
+7. (MT1 + ST) Open bleed valve away from electronics and people.
 
-8. Pressure Transducer calibration:
+8. (ET1) Pressure Transducer calibration:
 	1. Using the hydrostatic test, hold to various test pressure leading up to 800 psi and 1000 psi. 
 		1. Each pump should increase between 50-100 psi.
 		2. Record the various pressures down, and respective voltage values.
@@ -164,16 +166,17 @@ Start the Hydrostatic test.
 		4. Take reading in the cold-flows too.
 		5. \[PASS / FAIL]
 
-9. Drying the system:
+9. (MT1 + ET1) Drying the system:
 	1. Use inert gas (e.g CO2) to dry out the test system.
 	2. If no inter gas is available, use the N2O during the cold-flow test to dry out the system.
 	3. Wait 10 minutes for CO2 to clear area before approaching system (currently arbitrary time, looking to safety rules from EH&S).
 
 10. Prep for the Cold Flow Test (CFT) IFF there are no leaks through the system.
-11. Disconnect the water line from the pump
-12. Disconnect the pump from the system.
-13. Electronics can stay connected - unless repairs need to be made.
-14. Begin preparations for the Cold Flow Test 
+11. (MT1 + ST) Disconnect the water line from the pump
+12. (MT1 + ST) Disconnect the pump from the system.
+13. (MT1 + ST) Electronics can stay connected - unless repairs need to be made.
+14. If there are any fires or personnel injuries default to the emergency procedures for the required issue. 
+15. (MT1 + ST) Begin preparations for the Cold Flow Test 
 
 #### Emergency Procedures
 
@@ -195,7 +198,7 @@ Fire Issue:
 3. Inform proper authorities as directed by the RSO.
 
 Personnel Injury:
-1. Announce personnel injury
+1. Test manager announce personnel injury
 2. Inform RSO & Contact authorities if needed 
 3. Remove person from site if possible
 4. Utilize equipment from First AID kit to fix issue unless told otherwise.
