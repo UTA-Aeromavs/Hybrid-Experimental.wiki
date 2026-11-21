@@ -189,7 +189,8 @@ Personnel responsible for each step is denoted in parenthesis next to the checkb
 17. (TM) Declare systems check successful if no issues, otherwise note issues down.
 
 Image 1: Pump diagram
-![](doc_assets/Pasted%20image%2020261121170146.png)
+![pumpdiagram](doc_assets/pumpdiagram.png)
+
 #### Standard Procedure
 Start the Hydrostatic test.
 
