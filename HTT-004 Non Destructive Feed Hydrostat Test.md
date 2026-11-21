@@ -6,6 +6,26 @@ Requires
 [HTT-009 Cleaning Standard](HTT-009%20Cleaning%20Standard.md)
 
 
+## Pre-move Procedure 
+These are tests to be done prior to leaving the lab. This is to ensure all systems are ready to function for the Hydrostatic test. 
+
+
+### Electronics Testing
+1. Test if the power supply functions.
+	1. Use the multimeter to check if the battery output is within range (Find range from Nick & Ali).
+2. Continuity testing to check if everything is wired corrected. 
+3. Check if microcontrollers are functioning
+4. Check if software is installed & working on main and redundant computers (Nick and Ali)
+	1. Putty
+
+### Packing
+Make sure Karthik doesn't forget stuff again. >:(
+
+1. 
+
+### joel can't think of the next one.
+
+
 ## Hydrostatic Test & Procedure
 
 ### HST.1 Purpose of the Hydrostatic Test
@@ -15,26 +35,33 @@ Prior to the test, the entire system will be cleaned thoroughly to avoid contami
 
 The HST achieves several critical objectives. First, it verifies that all welded joints, threaded connections, and component interfaces are properly sealed and can withstand operational pressures. Second, it confirms that the system maintains pressure without leaks across the entire assembly and all connection points. Third, it identifies manufacturing defects such as pinholes, cracks, improper welds, and assembly errors that could compromise system safety. Finally, it validates that no backflow occurs through one-way valves or check valves. During the test, the HST establishes baseline pressure-holding capability and provides a final validation of system integrity.
 
-### HST. 2 Required Tools
+### HST. 2 Required Tools & Components
 The following tools will be signed and checked off on the physical copy of the Hydrostatic  Testing Checklist.
 
+#### Structural
 * Trailer
 * NEMA/ Wood box + Electronics Box
 	* Attached to Nitrous Tank Holder
 	* Electronics and Wiring set in box prior to test day
+	* Installed to the test stand.
 * Test Stand 
 - Nitrous Feed Line System 
 - Pressure Transducers 
+- CO2 Canisters
+- OnBoard Microcontrollers
+
+
+#### Tools
 - Multimeter 
 - Gas Sensors
 	- Honeywell Sensor
 	- Toptes Sensor
-- CO2 canisters
 - Electrical Tape 
 - Wire Stripper 
 - Crimping Tool 
 - Spare power cables between power supply and microcontrollers 
 - Spare Microcontroller (HELTEK ESP 32) 
+
 - Solid Core Wire 
 - Wire Cutter
 - Pipe Dope 
@@ -51,7 +78,7 @@ The following tools will be signed and checked off on the physical copy of the H
 - Buckets 
 - Motor to pump water (yet to determine)
 - Cold Water 
-- Linear Actuator
+- Linear Actuator <- replacement
 - Combustion Chamber
 - Actuators
 - Load sensor
@@ -64,28 +91,35 @@ The following tools will be signed and checked off on the physical copy of the H
 ### HST.3 Design Requirements Assessed
 1. The system has to hold at least 1000 psi and allow proper fluid flow 
 	1. without leaks and chokes.  
-2. The cutoff valves need to function properly 
-3. Calibrate Pressure Transducer
+2. The cutoff valves need to function properly.
+	1. Cutoff valves need to close at both operating pressure and 1000 PSI.
+3. Calibrate Pressure Transducer.
+	1. Certain data points
+	2. Certain resolution to the data points. (discuss w/ N & A)
 
 
 ### HST.4 Pass/Fail Criterion
 1. Summary of the [HTT-008 Leaky Soap Test](HTT-008%20Leaky%20Soap%20Test.md) : 
-	* What is the Leaky Soap Test? The leaky soap test allows the team to test leaks with out harmful chemicals. In this case, the team utilizes diluted dish/hand soap, which is then pumped into the system too look for clogs and leaks. This allows the team make fixes prior to pressurization with water to 1000 psi, inhibiting any 
+	* What is the Leaky Soap Test? The leaky soap test allows the team to test leaks with out harmful chemicals. In this case, the team utilizes diluted dish/hand soap, which is then pumped into the system too look for clogs and leaks. This allows the team make fixes prior to pressurization with water to 1000 psi, inhibiting any failures to pass on to the next phase. 
 	* Summary: 
-2. Electronics validation
-3. Materials Packed
-4. RSO Approval \[Pass / Fail ]
-5. Mechanics
+2. Materials Packed \[Pass/Fail]
+3. RSO Approval \[Pass / Fail ]
+4. Electronics validation [HTT-005 Electronic Systems Check](HTT-005%20Electronic%20Systems%20Check.md) \[Pass / Fail]
+	* (ask N & A)
+	* Comms check
+	* Packets moving
+5. Instrumentation Calibration
+6. Mechanics
 	* Can the system hold 1000 psi? \[PASS / FAIL]
 	* Is the MTS secure? \[PASS / FAIL]
 	* Are all components on the MTS Secure and immovable for the testing phase? \[PASS / FAIL]
-6. Are there pressure leaks? 
+7. Are there pressure leaks? 
 	1. True / False 
 	2. If it does leak, can the leaks be fixed? 
 		1. True / False
-7. Is the Linear actuator able to move to set positions?
-8. Pressure and Temperature monitoring \[PASS / FAIL]
-9. Are all components properly cleaned? \[PASS/FAIL]
+8. Is the Linear actuator able to move to set positions?
+9. Pressure and Temperature monitoring \[PASS / FAIL]
+10. Are all components properly cleaned? \[PASS/FAIL]
 
 ### HST.5 Flight Deck & Required Personnel
 The roles of the Flight Deck and personnel are not restricted to organizational roles. This is to ensure that all knowledgeable personnel are applied efficiently.
