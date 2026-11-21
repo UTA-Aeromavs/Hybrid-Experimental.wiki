@@ -19,11 +19,10 @@ These are tests to be done prior to leaving the lab. This is to ensure all syste
 	1. Putty
 
 ### Packing
-Make sure Karthik doesn't forget stuff again. >:(
+Ensure all the lists are packed and secured in required boxes or on the trailer/test stand. Tool & Safety must go in separate boxes. 
+* If there are multiple boxes (i.e. multiple tool boxes or multiple safety boxes) number boxes and put the number next to the item.
 
-1. 
-
-### joel can't think of the next one.
+Require another person to verify everything is packed. (PM)
 
 
 ## Hydrostatic Test & Procedure
@@ -38,6 +37,15 @@ The HST achieves several critical objectives. First, it verifies that all welded
 ### HST. 2 Required Tools & Components
 The following tools will be signed and checked off on the physical copy of the Hydrostatic  Testing Checklist.
 
+#### Safety & PPE
+- Gas Sensors (REQUIRED)
+	- Honeywell Sensor
+	- Toptes Sensor
+- Nitrile Gloves
+- Safety glasses.
+- First AID Kit
+- Fire extinguisher(s)
+
 #### Structural
 * Trailer
 * NEMA/ Wood box + Electronics Box
@@ -49,19 +57,21 @@ The following tools will be signed and checked off on the physical copy of the H
 - Pressure Transducers 
 - CO2 Canisters
 - OnBoard Microcontrollers
-
+- Motor to pump water (yet to determine)
+- Buckets 
+- Cold Water 
+- Linear Actuator <- replacement
+- Combustion Chamber
+- Actuators
+- Load sensor
 
 #### Tools
 - Multimeter 
-- Gas Sensors
-	- Honeywell Sensor
-	- Toptes Sensor
 - Electrical Tape 
 - Wire Stripper 
 - Crimping Tool 
 - Spare power cables between power supply and microcontrollers 
 - Spare Microcontroller (HELTEK ESP 32) 
-
 - Solid Core Wire 
 - Wire Cutter
 - Pipe Dope 
@@ -75,17 +85,8 @@ The following tools will be signed and checked off on the physical copy of the H
 - Clamp 
 - Hex Headset
 - Allen Key Set 
-- Buckets 
-- Motor to pump water (yet to determine)
-- Cold Water 
-- Linear Actuator <- replacement
-- Combustion Chamber
-- Actuators
-- Load sensor
-- Nitrile Gloves
-- Safety glasses.
-- First AID Kit
-- Fire extinguishers
+- Flashlight
+
 
 
 ### HST.3 Design Requirements Assessed
@@ -133,16 +134,16 @@ Will ensure the team follows standard, emergency, and safety procedures as setup
 ##### Mechanics Field Technician 1 (MT1)
 Lead Mechanics Technician on site. Performs mechanical Setup and monitors mechanical system during testing for failure points. Will perform on site fixes prior to any tests if safe to do so with approval from the Test Manager
 
+##### Mechanics Field Technician 2 (MT2)
+Assists & follows directions from MT1 with the mechanical setup and monitoring the system during testing for failure points. Will assist in performing on sites prior to any tests if safe to do so with approval from the Test Manager. 
+
 ##### Electronics Field Technician 1 (ET1)
 Lead Electronics Technician on site. Performs electrical systems setup and monitors electrical system during testing for failure points. Will send radio command to system on-board computers to initiate and shut down tests. Will perform on site fixes prior to any tests if safe to do so with approval from Test Manager. 
 
 ==================================================================
 
-#### Supporting Technicians
+#### Supporting Technicians: Non-flight deck Personnel
 All of the members who assist in the setup, and clean up of the equipment, providing their support and expertise when needed. 
-
-##### Mechanics Field Technician 2 (MT2)
-Assists MT1 with the mechanical setup and monitoring the system during testing for failure points. Will assist in performing on sites prior to any tests if safe to do so with approval from the Test Manager. 
 
 ##### Electronics Field Technician 2 (ET2)
 Assists ET 1 with electrical system setup and monitoring electrical system during testing for failure points. Will perform on site fixes prior to any tests if safe to do so with approval from the Test Manager.
@@ -158,29 +159,37 @@ Personnel responsible for each step is denoted in parenthesis next to the checkb
 3. If step does not require a specific person, such as transporting equipment to the MTS, step will denote (# Other).
 
 #### Systems & Pump Check
-1.  (TM) Check in with the RSO and communicate the CFT plan
+1. (TM) Check in with the RSO and communicate the HST plan
 2. (TM) Work with RSO to determine appropriate test stand location
 	1. Test location should consider:
 		1. Distance from possible safety lines
 		2. Wind direction and speed 
 		3. Orientation test stand is placed 
-
-3.  Collect water into a reservoir.
-4. (TM + MT1 + ET1) Ensure system is connected to the MTS
-5. Electronics: Solenoid 
-6. (MT1) Connect pump to water line and reservoir.
+3. (TM) Stand-off distance
+4.  Collect water into a reservoir. (Specify amount)
+5. (TM + MT1 + MT2) Secure the trailer to ground.
+	1. Stakes (define method)
+6. (ET1) Verify wiring did not come loose in the move.
+7. (ET1) Connect to microcontroller (Note which one)
+	1. Send test command to verify connection is established.
+8. (ET1) Test if Solenoids open & close.
+	1. Must be audible click.
+9. (MT1) Ensure pump valve is physically closed.
+10. (MT1) Connect pump to water line and reservoir.
 	1. Ensure high-pressure hose is connected to the pump securely. 
-7. Connect pump to the system.
-8. Ensure pump valve is physically closed.
-9. Turn on pump.
-10. Check pressure gauge - ensure reading zero.
-11. Make verbal command: "PUMP OPEN".
-12. Open Pump valve - relive pump of fluid into the system.
+11. (MT1) Connect water pump to the system.
+12. (MT1) Make verbal command: "PUMP OPEN".
+13. (MT1) Turn on pump.
+14. (TM + MT1) Check pressure gauge - ensure reading zero.
+15. (MT1) Open Pump valve - relive pump of fluid into the system.
 	1. Ensure the bleed valve is open.
 	2. Ensure the solenoid is open.
-13. Ensure bleed valve has consistent fluid coming out.
+16. (MT1) Ensure bleed valve has consistent fluid coming out.
 	1. If successful close bleed valve.
+17. (TM) Declare systems check successful if no issues, otherwise note issues down.
 
+Image 1: Pump diagram
+![](doc_assets/Pasted%20image%2020261121170146.png)
 #### Standard Procedure
 Start the Hydrostatic test.
 
