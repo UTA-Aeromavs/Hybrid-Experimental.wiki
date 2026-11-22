@@ -9,6 +9,7 @@ Requires
 ## Pre-move Procedure 
 These are tests to be done prior to leaving the lab. This is to ensure all systems are ready to function for the Hydrostatic test. 
 
+(add a section to ensure all manifolds are color-coded to identify proper manifold sections.)
 
 ### Electronics Testing
 1. Test if the power supply functions.
@@ -193,16 +194,24 @@ Image 1: Pump diagram
 
 #### Standard Procedure
 Start the Hydrostatic test.
+(add testing of fail mode + respective diagrams.)
 
-1. (MT1) Continuously pump until 800 psi reached.
-2. (MT1) Pump to hold at 800 psi.
-3. (MT1 + ST) Check for leaks at all connections and ports.
-4. (MT1) Increase pressure until 1000 psi reached.
-5. (MT1) Pump to hold at 1000 psi.
-6. (MT1 + ST) Check for leaks at all connections and ports. 
-7. (MT1 + ST) Open bleed valve away from electronics and people.
 
-8. (ET1) Pressure Transducer calibration:
+1. (MT1 + ET1) Pump increments of 50-100 psi. 
+	1. Hold at each increment. Record the pressure and voltage values 
+	2. Must do until 1000 psi.
+	3. Look to Step 9 of the standard procedure for analysis of the information. 
+2. (MT1) Continuously pump until 800 psi reached.
+3. (MT1) Pump to hold at 800 psi.
+4. (MT1 + ST) Check for leaks at all connections and ports.
+	1.  when at stand off distance, use phone camera to scan for leaks and cracks.
+	2. If there are leaks & cracks, note the location on the diagram, stop the test & commit a repair.
+5. (MT1) Increase pressure until 1000 psi reached.
+6. (MT1) Pump to hold at 1000 psi.
+7. (MT1 + ST) Check for leaks at all connections and ports. 
+8. (MT1 + ST) Open bleed valve away from electronics and people.
+
+9. (ET1) Pressure Transducer calibration: Note this is completed during the hydrostat. 
 	1. Using the hydrostatic test, hold to various test pressure leading up to 800 psi and 1000 psi. 
 		1. Each pump should increase between 50-100 psi.
 		2. Record the various pressures down, and respective voltage values.
@@ -210,17 +219,17 @@ Start the Hydrostatic test.
 		4. Take reading in the cold-flows too.
 		5. \[PASS / FAIL]
 
-9. (MT1 + ET1) Drying the system:
+10. (MT1 + ET1) Drying the system:
 	1. Use inert gas (e.g CO2) to dry out the test system.
 	2. If no inter gas is available, use the N2O during the cold-flow test to dry out the system.
 	3. Wait 10 minutes for CO2 to clear area before approaching system (currently arbitrary time, looking to safety rules from EH&S).
 
-10. Prep for the Cold Flow Test (CFT) IFF there are no leaks through the system.
-11. (MT1 + ST) Disconnect the water line from the pump
-12. (MT1 + ST) Disconnect the pump from the system.
-13. (MT1 + ST) Electronics can stay connected - unless repairs need to be made.
-14. If there are any fires or personnel injuries default to the emergency procedures for the required issue. 
-15. (MT1 + ST) Begin preparations for the Cold Flow Test 
+11. Prep for the Cold Flow Test (CFT) IFF there are no leaks through the system.
+12. (MT1 + ST) Disconnect the water line from the pump
+13. (MT1 + ST) Disconnect the pump from the system.
+14. (MT1 + ST) Electronics can stay connected - unless repairs need to be made.
+15. If there are any fires or personnel injuries default to the emergency procedures for the required issue. 
+16. (MT1 + ST) Begin preparations for the Cold Flow Test 
 
 #### Emergency Procedures
 
