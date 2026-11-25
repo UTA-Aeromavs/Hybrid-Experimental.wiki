@@ -15,6 +15,8 @@ Prior to the test, the entire system will be cleaned thoroughly to avoid contami
 
 The HST achieves several critical objectives. First, it verifies that all welded joints, threaded connections, and component interfaces are properly sealed and can withstand operational pressures. Second, it confirms that the system maintains pressure without leaks across the entire assembly and all connection points. Third, it identifies manufacturing defects such as pinholes, cracks, improper welds, and assembly errors that could compromise system safety. Finally, it validates that no backflow occurs through one-way valves or check valves. During the test, the HST establishes baseline pressure-holding capability and provides a final validation of system integrity.
 
+This HST test procedure document also contains the key to the flow of the system. Please make sure to refer to it if and when there is a failure of it is a part of the test. 
+
 ## Pre-move Procedure 
 These are tests to be done prior to leaving the lab. This is to ensure all systems are ready to function for the Hydrostatic test. 
 
@@ -86,7 +88,6 @@ The following tools will be signed and checked off on the physical copy of the H
 - Hex Headset
 - Allen Key Set 
 - Flashlight
-
 
 
 ### HST.3 Design Requirements Assessed
@@ -192,25 +193,30 @@ Image 1: Pump diagram
 ![pumpdiagram](doc_assets/pumpdiagram.png)
 
 #### Standard Procedure
-Start the Hydrostatic test.
-(add testing of fail mode + respective diagrams.)
+Start the Hydrostatic test. Note, if there is an emergency at any point during the standard procedure degrade to the Emergency procedures and follow the necessary steps to get back on track. 
+(add respective diagrams.)
 
+##### Route A
+Test the main line: Tank to Manifold A to Primary Valve to Manifold C.
+Look to Image 1 for visuals on the flow.
 
-1. (MT1 + ET1) Pump increments of 50-100 psi. 
+1. Ensure all valves of Manifold B are closed so no water can enter that line. 
+2. Ensure all valves of Manifold A are OPEN so water can flow. 
+3. (MT1 + ET1) Pump increments of 50-100 psi. 
 	1. Hold at each increment. Record the pressure and voltage values 
 	2. Must do until 1000 psi.
 	3. Look to Step 9 of the standard procedure for analysis of the information. 
-2. (MT1) Continuously pump until 800 psi reached.
-3. (MT1) Pump to hold at 800 psi.
-4. (MT1 + ST) Check for leaks at all connections and ports.
+4. (MT1) Continuously pump until 800 psi reached.
+5. (MT1) Pump to hold at 800 psi.
+6. (MT1 + ST) Check for leaks at all connections and ports.
 	1.  when at stand off distance, use phone camera to scan for leaks and cracks.
 	2. If there are leaks & cracks, note the location on the diagram, stop the test & commit a repair.
-5. (MT1) Increase pressure until 1000 psi reached.
-6. (MT1) Pump to hold at 1000 psi.
-7. (MT1 + ST) Check for leaks at all connections and ports. 
-8. (MT1 + ST) Open bleed valve away from electronics and people.
+7. (MT1) Increase pressure until 1000 psi reached.
+8. (MT1) Pump to hold at 1000 psi.
+9. (MT1 + ST) Check for leaks at all connections and ports. 
+10. (MT1 + ST) Open bleed valve away from electronics and people.
 
-9. (ET1) Pressure Transducer calibration: Note this is completed during the hydrostat. 
+11. (ET1) Pressure Transducer calibration: Note this is completed during the hydrostat. 
 	1. Using the hydrostatic test, hold to various test pressure leading up to 800 psi and 1000 psi. 
 		1. Each pump should increase between 50-100 psi.
 		2. Record the various pressures down, and respective voltage values.
@@ -218,21 +224,60 @@ Start the Hydrostatic test.
 		4. Take reading in the cold-flows too.
 		5. \[PASS / FAIL]
 
-10. (MT1 + ET1) Drying the system:
+12. (MT1 + ET1) Drying the system:
 	1. Use inert gas (e.g CO2) to dry out the test system.
 	2. If no inter gas is available, use the N2O during the cold-flow test to dry out the system.
 	3. Wait 10 minutes for CO2 to clear area before approaching system (currently arbitrary time, looking to safety rules from EH&S).
+13. Ensure all water is out of the system.
 
-11. Prep for the Cold Flow Test (CFT) IFF there are no leaks through the system.
-12. (MT1 + ST) Disconnect the water line from the pump
-13. (MT1 + ST) Disconnect the pump from the system.
-14. (MT1 + ST) Electronics can stay connected - unless repairs need to be made.
-15. If there are any fires or personnel injuries default to the emergency procedures for the required issue. 
-16. (MT1 + ST) Begin preparations for the Cold Flow Test 
+NOTE: The water tank and pump don't need to be moved, only the valves need to be closed or open depending on the test route. 
+
+##### Route B
+Test the redundant line: Tank to Manifold B to Primary Valve to Manifold C.
+Look to Image 1 for visuals on the flow.
+
+12. Ensure all valves of Manifold A are closed so no water can enter that line. 
+13. Ensure all valves of Manifold B are OPEN so water can flow. 
+14. (MT1 + ET1) Pump increments of 50-100 psi. 
+	1. Hold at each increment. Record the pressure and voltage values 
+	2. Must do until 1000 psi.
+	3. Look to Step 9 of the standard procedure for analysis of the information. 
+15. (MT1) Continuously pump until 800 psi reached.
+16. (MT1) Pump to hold at 800 psi.
+17. (MT1 + ST) Check for leaks at all connections and ports.
+	1.  when at stand off distance, use phone camera to scan for leaks and cracks.
+	2. If there are leaks & cracks, note the location on the diagram, stp the test & commit a repair.
+18. (MT1) Increase pressure until 1000 psi reached.
+19. (MT1) Pump to hold at 1000 psi.
+20. (MT1 + ST) Check for leaks at all connections and ports. 
+21. (MT1 + ST) Open bleed valve away from electronics and people.
+
+22. (ET1) Pressure Transducer calibration: Note this is completed during the hydrostat. 
+	1. Using the hydrostatic test, hold to various test pressure leading up to 800 psi and 1000 psi. 
+		1. Each pump should increase between 50-100 psi.
+		2. Record the various pressures down, and respective voltage values.
+		3. Plot in excel, to create function of 1st order (linear) - ideally what fits the function best
+		4. Take reading in the cold-flows too.
+		5. \[PASS / FAIL]
+
+23. (MT1 + ET1) Drying the system:
+	1. Use inert gas (e.g CO2) to dry out the test system.
+	2. If no inter gas is available, use the N2O during the cold-flow test to dry out the system.
+	3. Wait 10 minutes for CO2 to clear area before approaching system (currently arbitrary time, looking to safety rules from EH&S).
+24. Ensure all water is out of the system.
+
+
+25. Prep for the Cold Flow Test (CFT) IFF there are no leaks through the system.
+26. (MT1 + ST) Disconnect the water line from the pump
+27. (MT1 + ST) Disconnect the pump from the system.
+28. (MT1 + ST) Electronics can stay connected - unless repairs need to be made.
+29. If there are any fires or personnel injuries default to the emergency procedures for the required issue. 
+30. (MT1 + ST) Begin preparations for the Cold Flow Test 
+
 
 #### Emergency Procedures
 
-Leaks Issue:
+##### Leaks Issue:
 1. If there are fluid leaks present and noticed at any point in the system - initiate shut down. Look to the shutdown procedure for adjustments below.
 	1. For shutdown, close shut-off pumps to section off the leak.
 	2. Isolate the leak
@@ -242,20 +287,21 @@ Leaks Issue:
 		1. Add pipe dope to the leaking joint
 		2. Tighten the joint.
 3. Repeat the process for all leaks.
-4. Once leaks have been cleared, return to step 1 of the Standard Procedure. 
+4. Once leaks have been cleared, return to step 1 of the Standard Procedure of that Route. 
 
-Fire Issue:
-1. Announce fire is occurring, shut off water remotely if possible
-2. Grab fire extinguisher and smother out fire.
-3. Inform proper authorities as directed by the RSO.
+##### Fire Issue:
+1. Announce fire is occurring, shut off water remotely if possible.
+2. Move personnel to a safe distance.
+3. If possible grab fire extinguisher and smother out fire.
+4. Inform proper authorities as directed by the RSO Immediately.
 
-Personnel Injury:
+##### Personnel Injury:
 1. Test manager announce personnel injury
 2. Inform RSO & Contact authorities if needed 
 3. Remove person from site if possible
 4. Utilize equipment from First AID kit to fix issue unless told otherwise.
  
-Shutdown to make adjustments: 
+##### Shutdown to make adjustments: 
 - Close Nitrous tank line
 - DISARM the system by switching the arming switch to the OFF position
 - Unplug batteries
