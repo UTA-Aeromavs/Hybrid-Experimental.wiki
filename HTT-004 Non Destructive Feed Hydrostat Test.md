@@ -6,6 +6,15 @@ Requires
 [HTT-009 Cleaning Standard](HTT-009%20Cleaning%20Standard.md)
 
 
+## Hydrostatic Test & Procedure
+
+### HST.1 Purpose of the Hydrostatic Test
+The Hydrostatic Test (HST) validates the structural integrity and leak-tightness of the fuel system before pressurized flow testing. By using water as a non-hazardous test medium, the test safely exposes design and manufacturing flaws without the risks associated with combustible propellants – allowing engineers to identify and correct problems cost-effectively before critical testing phases.   
+
+Prior to the test, the entire system will be cleaned thoroughly to avoid contamination from machining and external debris. The cleaning will utilize industrial cleaners, water, isopropyl alcohol, and the ultrasonic cleaner. Once everything has been cleaned, the team will assemble the system.  With the system assembled, the system stressed under a leaky soap test to find weak points and fix it prior to pressurization. 
+
+The HST achieves several critical objectives. First, it verifies that all welded joints, threaded connections, and component interfaces are properly sealed and can withstand operational pressures. Second, it confirms that the system maintains pressure without leaks across the entire assembly and all connection points. Third, it identifies manufacturing defects such as pinholes, cracks, improper welds, and assembly errors that could compromise system safety. Finally, it validates that no backflow occurs through one-way valves or check valves. During the test, the HST establishes baseline pressure-holding capability and provides a final validation of system integrity.
+
 ## Pre-move Procedure 
 These are tests to be done prior to leaving the lab. This is to ensure all systems are ready to function for the Hydrostatic test. 
 
@@ -24,16 +33,6 @@ Ensure all the lists are packed and secured in required boxes or on the trailer/
 * If there are multiple boxes (i.e. multiple tool boxes or multiple safety boxes) number boxes and put the number next to the item.
 
 Require another person to verify everything is packed. (PM)
-
-
-## Hydrostatic Test & Procedure
-
-### HST.1 Purpose of the Hydrostatic Test
-The Hydrostatic Test (HST) validates the structural integrity and leak-tightness of the fuel system before pressurized flow testing. By using water as a non-hazardous test medium, the test safely exposes design and manufacturing flaws without the risks associated with combustible propellants – allowing engineers to identify and correct problems cost-effectively before critical testing phases.   
-
-Prior to the test, the entire system will be cleaned thoroughly to avoid contamination from machining and external debris. The cleaning will utilize industrial cleaners, water, isopropyl alcohol, and the ultrasonic cleaner. Once everything has been cleaned, the team will assemble the system.  With the system assembled, the system stressed under a leaky soap test to find weak points and fix it prior to pressurization. 
-
-The HST achieves several critical objectives. First, it verifies that all welded joints, threaded connections, and component interfaces are properly sealed and can withstand operational pressures. Second, it confirms that the system maintains pressure without leaks across the entire assembly and all connection points. Third, it identifies manufacturing defects such as pinholes, cracks, improper welds, and assembly errors that could compromise system safety. Finally, it validates that no backflow occurs through one-way valves or check valves. During the test, the HST establishes baseline pressure-holding capability and provides a final validation of system integrity.
 
 ### HST. 2 Required Tools & Components
 The following tools will be signed and checked off on the physical copy of the Hydrostatic  Testing Checklist.
