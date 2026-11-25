@@ -202,21 +202,21 @@ Look to Image 1 for visuals on the flow.
 
 1. Ensure all valves of Manifold B are closed so no water can enter that line. 
 2. Ensure all valves of Manifold A are OPEN so water can flow. 
-3. (MT1 + ET1) Pump increments of 50-100 psi. 
-	1. Hold at each increment. Record the pressure and voltage values 
-	2. Must do until 1000 psi.
-	3. Look to Step 9 of the standard procedure for analysis of the information. 
-4. (MT1) Continuously pump until 800 psi reached.
-5. (MT1) Pump to hold at 800 psi.
-6. (MT1 + ST) Check for leaks at all connections and ports.
+	1. (MT1 + ET1) Note: Pump increments of 50-100 psi. 
+		1. Hold at each increment. Record the pressure and voltage values 
+		2. Must do until 1000 psi.
+		3. Look to Step 9 of the standard procedure for analysis of the information. 
+3. (MT1) Continuously pump until 800 psi reached.
+4. (MT1) Pump to hold at 800 psi.
+5. (MT1 + ST) Check for leaks at all connections and ports.
 	1.  when at stand off distance, use phone camera to scan for leaks and cracks.
 	2. If there are leaks & cracks, note the location on the diagram, stop the test & commit a repair.
-7. (MT1) Increase pressure until 1000 psi reached.
-8. (MT1) Pump to hold at 1000 psi.
-9. (MT1 + ST) Check for leaks at all connections and ports. 
-10. (MT1 + ST) Open bleed valve away from electronics and people.
+6. (MT1) Increase pressure until 1000 psi reached.
+7. (MT1) Pump to hold at 1000 psi.
+8. (MT1 + ST) Check for leaks at all connections and ports. 
+9. (MT1 + ST) Open bleed valve away from electronics and people.
 
-11. (ET1) Pressure Transducer calibration: Note this is completed during the hydrostat. 
+10. (ET1) Pressure Transducer calibration: Note this is completed during the hydrostat. 
 	1. Using the hydrostatic test, hold to various test pressure leading up to 800 psi and 1000 psi. 
 		1. Each pump should increase between 50-100 psi.
 		2. Record the various pressures down, and respective voltage values.
@@ -224,11 +224,11 @@ Look to Image 1 for visuals on the flow.
 		4. Take reading in the cold-flows too.
 		5. \[PASS / FAIL]
 
-12. (MT1 + ET1) Drying the system:
+11. (MT1 + ET1) Drying the system:
 	1. Use inert gas (e.g CO2) to dry out the test system.
 	2. If no inter gas is available, use the N2O during the cold-flow test to dry out the system.
 	3. Wait 10 minutes for CO2 to clear area before approaching system (currently arbitrary time, looking to safety rules from EH&S).
-13. Ensure all water is out of the system.
+12. Ensure all water is out of the system.
 
 NOTE: The water tank and pump don't need to be moved, only the valves need to be closed or open depending on the test route. 
 
@@ -238,21 +238,21 @@ Look to Image 1 for visuals on the flow.
 
 12. Ensure all valves of Manifold A are closed so no water can enter that line. 
 13. Ensure all valves of Manifold B are OPEN so water can flow. 
-14. (MT1 + ET1) Pump increments of 50-100 psi. 
-	1. Hold at each increment. Record the pressure and voltage values 
-	2. Must do until 1000 psi.
-	3. Look to Step 9 of the standard procedure for analysis of the information. 
-15. (MT1) Continuously pump until 800 psi reached.
-16. (MT1) Pump to hold at 800 psi.
-17. (MT1 + ST) Check for leaks at all connections and ports.
+	1. (MT1 + ET1) Note: Pump increments of 50-100 psi. 
+		1. Hold at each increment. Record the pressure and voltage values 
+		2. Must do until 1000 psi.
+		3. Look to Step 9 of the standard procedure for analysis of the information. 
+14. (MT1) Continuously pump until 800 psi reached.
+15. (MT1) Pump to hold at 800 psi.
+16. (MT1 + ST) Check for leaks at all connections and ports.
 	1.  when at stand off distance, use phone camera to scan for leaks and cracks.
 	2. If there are leaks & cracks, note the location on the diagram, stp the test & commit a repair.
-18. (MT1) Increase pressure until 1000 psi reached.
-19. (MT1) Pump to hold at 1000 psi.
-20. (MT1 + ST) Check for leaks at all connections and ports. 
-21. (MT1 + ST) Open bleed valve away from electronics and people.
+17. (MT1) Increase pressure until 1000 psi reached.
+18. (MT1) Pump to hold at 1000 psi.
+19. (MT1 + ST) Check for leaks at all connections and ports. 
+20. (MT1 + ST) Open bleed valve away from electronics and people.
 
-22. (ET1) Pressure Transducer calibration: Note this is completed during the hydrostat. 
+21. (ET1) Pressure Transducer calibration: Note this is completed during the hydrostat. 
 	1. Using the hydrostatic test, hold to various test pressure leading up to 800 psi and 1000 psi. 
 		1. Each pump should increase between 50-100 psi.
 		2. Record the various pressures down, and respective voltage values.
@@ -260,19 +260,18 @@ Look to Image 1 for visuals on the flow.
 		4. Take reading in the cold-flows too.
 		5. \[PASS / FAIL]
 
-23. (MT1 + ET1) Drying the system:
-	1. Use inert gas (e.g CO2) to dry out the test system.
+22. (MT1 + ET1) Drying the system:
+	1. Use inert gas (e.g. N2) to dry out the test system.
 	2. If no inter gas is available, use the N2O during the cold-flow test to dry out the system.
-	3. Wait 10 minutes for CO2 to clear area before approaching system (currently arbitrary time, looking to safety rules from EH&S).
-24. Ensure all water is out of the system.
+	3. Wait 10 minutes for N2 to clear area before approaching system (currently arbitrary time, looking to safety rules from EH&S).
+23. Ensure all water is out of the system.
 
-
-25. Prep for the Cold Flow Test (CFT) IFF there are no leaks through the system.
-26. (MT1 + ST) Disconnect the water line from the pump
-27. (MT1 + ST) Disconnect the pump from the system.
-28. (MT1 + ST) Electronics can stay connected - unless repairs need to be made.
-29. If there are any fires or personnel injuries default to the emergency procedures for the required issue. 
-30. (MT1 + ST) Begin preparations for the Cold Flow Test 
+24. Prep for the Cold Flow Test (CFT) IFF there are no leaks through the system.
+25. (MT1 + ST) Disconnect the water line from the pump
+26. (MT1 + ST) Disconnect the pump from the system.
+27. (MT1 + ST) Electronics can stay connected - unless repairs need to be made.
+28. If there are any fires or personnel injuries default to the emergency procedures for the required issue. 
+29. (MT1 + ST) Begin preparations for the Cold Flow Test 
 
 
 #### Emergency Procedures
